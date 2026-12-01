@@ -1,318 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Travis Cloke</title>
-    <link rel="stylesheet" href="./styles.css" />
-    <script
-      src="https://kit.fontawesome.com/07439be901.js"
-      crossorigin="anonymous"
-    ></script>
-  </head>
-  <body>
-    <section id="about-me">
-      <nav>
-        <div class="personal_logo">Travis Cloke</div>
-        <ul class="nav__link--list">
-          <li class="nav__link">
-            <a
-              href="#languages"
-              class="nav__link--anchor link__hover-effect link__hover-effect--black"
-              >Languages</a
-            >
-          </li>
-          <li class="nav__link">
-            <a
-              href="#projects"
-              class="nav__link--anchor link__hover-effect link__hover-effect--black"
-              >Projects</a
-            >
-          </li>
-          <li class="nav__link">
-            <a
-              href="mailto:travis.cloke84@hotmail.com"
-              class="nav__link--anchor link__link--anchor-primary"
-              >Contact</a
-            >
-          </li>
-        </ul>
-      </nav>
-      <div class="flex flex-1">
-        <div class="about-me__info row">
-          <div class="about-me__info--container">
-            <figure class="about-me__picture--mask">
-              <img
-                src="./assets/My Website Photos/Assets/135203972_3717464501610043_6142957175010417252_n.jpg"
-                class="about-me__picture"
-                alt="Picture of Me"
-              />
-            </figure>
-            <h1 class="about-me__info--title">
-              Hi, I'm <span class="text--scarlet">Travis Cloke!</span>
-            </h1>
-            <p class="about-me__info--para">
-              I am a
-              <strong class="text--scarlet">
-                New Starting Front-End Developer</strong
-              >
-              with a passion for creating beautiful and functional web
-              applications. I have experience working with HTML, CSS,
-              JavaScript, and React. I am always eager to learn new technologies
-              and improve my skills.
-            </p>
-            <div class="about-me__links">
-              <a
-                href="https://github.com/traviscloke126"
-                target="_blank"
-                class="about-me__link"
-              >
-                <i class="fa-brands fa-github"></i
-              ></a>
-              <a
-                href="mailto:travis.cloke84@hotmail.com"
-                class="about-me__link"
-              >
-                <i class="fa-solid fa-envelope"></i
-              ></a>
-              <a
-                href="https://www.linkedin.com/in/travis-cloke-1ab463393/"
-                target="_blank"
-                class="about-me__link"
-              >
-                <i class="fa-brands fa-linkedin-in"></i
-              ></a>
-              <a
-                href="./assets/My Website Photos/Assets/Resume (1).pdf"
-                target="_blank"
-                class="about-me__link"
-              >
-                <i class="fa-regular fa-file-pdf"></i
-              ></a>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Travis Cloke | Websites for Local Businesses</title>
+<meta name="description" content="Travis Cloke builds clean, simple websites for small businesses in and around Hutchinson, Kansas, then hands them over so the owner can make their own edits." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:wght@400;600;700&display=swap" />
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Travis Cloke, back to top">
+      <strong>Travis Cloke</strong>
+      <span>Web design · Hutchinson, KS</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#process">How it works</a>
+      <a href="#about">About</a>
+      <a class="btn btn-primary" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Websites for local businesses</p>
+        <h1>A website that looks as good as <em>the work you do.</em></h1>
+        <p class="lead">I'm Travis Cloke. I build clean, simple websites for small businesses in and around Hutchinson, then hand them over so you own them and can make your own edits.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:travis.cloke84@hotmail.com?subject=Website%20for%20my%20business">Email me about your site</a>
+          <a class="btn btn-ghost" href="#work">See my work</a>
+        </div>
+      </div>
+      <aside class="spec" aria-labelledby="spec-title">
+        <h2 id="spec-title">Every site comes with</h2>
+        <dl>
+          <div class="row"><dt>Pages</dt><dd>Home, services, about and contact, plus whatever else your business needs</dd></div>
+          <div class="row"><dt>Works on</dt><dd>Phones, tablets and computers</dd></div>
+          <div class="row"><dt>Hosting</dt><dd>Free on GitHub Pages, so there's no monthly hosting bill</dd></div>
+          <div class="row"><dt>Ownership</dt><dd>Yours, set up in your own account</dd></div>
+          <div class="row"><dt>Edits</dt><dd>I show you how to change text and photos yourself</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block alt" id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Recent work</p>
+        <h2>Sites I've built</h2>
+        <p>A business concept, my own company's site, and a training project.</p>
+      </div>
+      <div class="work">
+        <article class="card">
+          <figure><img src="./assets/My%20Website%20Photos/Assets/electrician-concept.jpg" alt="Concept website for a local electrical contractor" loading="lazy" /></figure>
+          <div class="card-body">
+            <span class="kind">Concept · local contractor</span>
+            <h3>Electrical Contractor Website</h3>
+            <p>A five-page redesign concept with a quote request pop-up, an "Ask the Electrician" video FAQ and a community program page for helping veterans, disabled residents and seniors update older homes. Built so the owner can edit it himself.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Jekyll</li><li>GitHub Pages</li></ul>
+            <div class="card-links"><span class="note">Live link once the owner signs off</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="./assets/My%20Website%20Photos/Assets/apex-vector-site.jpg" alt="Apex Vector LLC drone services website" loading="lazy" /></figure>
+          <div class="card-body">
+            <span class="kind">My business</span>
+            <h3>Apex Vector LLC</h3>
+            <p>The website for my veteran-owned drone services business. Pricing and ROI calculators that share one rate card, a quote request form, safety and flight operations pages, and an FAQ.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Jekyll</li><li>GitHub Pages</li></ul>
+            <div class="card-links"><a href="https://apexvectoruas.com/" target="_blank" rel="noopener">Visit site ↗</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="./assets/My%20Website%20Photos/Assets/library-ecommerce.jpg" alt="Library online bookstore practice site" loading="lazy" /></figure>
+          <div class="card-body">
+            <span class="kind">Training project</span>
+            <h3>Library Online Bookstore</h3>
+            <p>An e-commerce practice site with a landing page, featured and latest book sections with sale pricing, and a books page that sorts by price and rating.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="card-links">
+              <a href="https://apexvectoruas.com/E-Commerce/" target="_blank" rel="noopener">Visit site ↗</a>
+              <a href="https://github.com/traviscloke126/E-Commerce" target="_blank" rel="noopener">Code ↗</a>
             </div>
           </div>
-          <figure class="about-me__img--container">
-            <img
-              src="./assets/My Website Photos/Assets/undraw_programming_j1zw.svg"
-              class="about-me__img"
-              alt=""
-            />
-          </figure>
-        </div>
+        </article>
       </div>
-    </section>
-    <section id="languages">
-      <div class="container">
-        <div class="row">
-          <h1 class="section__title">
-            This is my <span class="text--purple">Techonlogy stack</span>
-          </h1>
-          <div class="language__list">
-            <div class="language">
-              <figure class="language__img--wrapper">
-                <img
-                  src="./assets/My Website Photos/Assets/HTML5_Badge.svg.png"
-                  class="language__img"
-                  alt=""
-                />
-              </figure>
-              <span class="language__name">HTML</span>
-            </div>
-            <div class="language">
-              <figure class="language__img--wrapper">
-                <img
-                  src="./assets/My Website Photos/Assets/css-131-722685.webp"
-                  class="language__img"
-                  alt=""
-                />
-              </figure>
-              <span class="language__name">HTML</span>
-            </div>
-            <div class="language">
-              <figure class="language__img--wrapper">
-                <img
-                  src="./assets/My Website Photos/Assets/javascript-1-225993.webp"
-                  class="language__img"
-                  alt=""
-                />
-              </figure>
-              <span class="language__name">HTML</span>
-            </div>
-            <div class="language">
-              <figure class="language__img--wrapper">
-                <img
-                  src="./assets/My Website Photos/Assets/typescript-3521774-2945272.webp"
-                  class="language__img"
-                  alt=""
-                />
-              </figure>
-              <span class="language__name">HTML</span>
-            </div>
-          </div>
-        </div>
+    </div>
+  </section>
+
+  <section class="block" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2>From first talk to your own site</h2>
       </div>
-    </section>
-    <section id="projects">
-      <div class="container">
-        <div class="row">
-          <h1 class="section__title">
-            Here are <span class="text--scarlet">Projects</span> to view.
-          </h1>
-          <ul class="project__list">
-            <!-- Electrician concept site. Kept unnamed until the owner approves.
-                 Once approved: update the title/description and add the live-site link below. -->
-            <li class="project">
-              <div class="project__wrapper">
-                <img
-                  src="./assets/My Website Photos/Assets/electrician-concept.jpg"
-                  class="project__img"
-                  alt="Concept website design for a local electrical contractor"
-                />
-                <div class="project__descripton">
-                  <h3 class="project__description--title">Electrical Contractor Website (Concept)</h3>
-                  <h4 class="project__description--sub-title">
-                    HTML, CSS, JavaScript, Jekyll, GitHub Pages
-                  </h4>
-                  <p class="project__description--para">
-                    A custom redesign concept for a local electrical contractor.
-                    Five pages with a quote request pop-up, an "Ask the
-                    Electrician" video FAQ, and a community program page for
-                    helping veterans, disabled residents and seniors update older
-                    homes. Built so the owner can edit it himself, with free
-                    hosting on GitHub Pages.
-                  </p>
-                  <div class="project__description--link">
-                    <a
-                      href="https://www.github.com/traviscloke126"
-                      target="_blank"
-                      class="project__description--link"
-                    >
-                      <i class="fab fa-github"></i>
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </li>
-            <li class="project">
-              <div class="project__wrapper">
-                <img
-                  src="./assets/My Website Photos/Assets/apex-vector-site.jpg"
-                  class="project__img"
-                  alt="Apex Vector LLC drone services website"
-                />
-                <div class="project__descripton">
-                  <h3 class="project__description--title">Apex Vector LLC</h3>
-                  <h4 class="project__description--sub-title">
-                    HTML, CSS, JavaScript, Jekyll, GitHub Pages
-                  </h4>
-                  <p class="project__description--para">
-                    The website for my veteran-owned drone services business.
-                    Live pricing and ROI calculators that share one rate card,
-                    a quote intake form, safety and flight operations pages, and
-                    an FAQ.
-                  </p>
-                  <div class="project__description--link">
-                    <a
-                      href="https://www.github.com/traviscloke126"
-                      target="_blank"
-                      class="project__description--link"
-                    >
-                      <i class="fab fa-github"></i>
-                    </a>
-                    <a
-                      href="https://apexvectoruas.com/"
-                      target="_blank"
-                      class="project__description--link"
-                    >
-                      <i class="fas fa-link"></i>
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </li>
-            <li class="project">
-              <div class="project__wrapper">
-                <img
-                  src="./assets/My Website Photos/Assets/library-ecommerce.jpg"
-                  class="project__img"
-                  alt="Library online bookstore project"
-                />
-                <div class="project__descripton">
-                  <h3 class="project__description--title">Library Online Bookstore</h3>
-                  <h4 class="project__description--sub-title">
-                    HTML, CSS, JavaScript
-                  </h4>
-                  <p class="project__description--para">
-                    An e-commerce practice site for an online bookstore, with a
-                    landing page, featured and latest book sections showing sale
-                    pricing, and a books page with price and rating sorting.
-                  </p>
-                  <div class="project__description--link">
-                    <a
-                      href="https://github.com/traviscloke126/E-Commerce"
-                      target="_blank"
-                      class="project__description--link"
-                    >
-                      <i class="fab fa-github"></i>
-                    </a>
-                    <a
-                      href="https://apexvectoruas.com/E-Commerce/"
-                      target="_blank"
-                      class="project__description--link"
-                    >
-                      <i class="fas fa-link"></i>
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </li>
-          </ul>
-        </div>
+      <ol class="steps">
+        <li><h3>We talk</h3><p>Tell me about your business, your customers and what the site needs to do, in person or over the phone.</p></li>
+        <li><h3>I build a concept</h3><p>You get a working link you can click through on your phone, not a sketch.</p></li>
+        <li><h3>You send changes</h3><p>Notes, photos and wording go back and forth until it feels like yours.</p></li>
+        <li><h3>I hand it over</h3><p>I set it up in your own account with free hosting and show you how to make edits.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block alt" id="about">
+    <div class="wrap about">
+      <img src="./assets/My%20Website%20Photos/Assets/headshot.jpg" alt="Travis Cloke" loading="lazy" />
+      <div class="about-text">
+        <p class="eyebrow">About me</p>
+        <h2>Local, hands-on, and easy to reach</h2>
+        <p>I spent 10 years in the U.S. Army as a CH-47 Chinook helicopter repairer, and now I run Apex Vector, a drone services business here in Reno County. I learned front-end web development through hands-on training and build websites for local businesses on the side.</p>
+        <p>I like doing things by the checklist, and that carries over to websites: they should work on every phone, load quickly and be easy for you to keep up to date.</p>
+        <ul class="facts"><li>Army veteran</li><li>Based in Hutchinson, Kansas</li><li>HTML · CSS · JavaScript · Jekyll</li></ul>
       </div>
-    </section>
-    <footer>
-      <div class="row footer__row">
-        <a href="#" class="footer_anchor">
-          <figure class="footer__logo">
-            <img
-              src="./assets/My Website Photos/Assets/TC logo.jpg"
-              class="footer__logo--img"
-              alt=""
-            />
-          </figure>
-          <span class="footer__logo--popper">
-            Top
-            <i class="fas fa-arrow-up"></i>
-          </span>
-        </a>
-        <div class="footer__social--list">
-          <a
-            href="https://github.com/traviscloke126"
-            class="footer__social--link link__hover-effect link__hover-effect--white"
-            target="_blank"
-            >Github</a
-          >
-          <a
-            href="mailto:travis.cloke84@hotmail.com"
-            class="footer__social--link link__hover-effect link__hover-effect--white"
-            target="_blank"
-            >Email</a
-          >
-          <a
-            href="https://www.linkedin.com/in/travis-cloke-1ab463393/"
-            class="footer__social--link link__hover-effect link__hover-effect--white"
-            target="_blank"
-            >Linked-In</a
-          >
-          <a
-            href="./assets/My Website Photos/Assets/Resume (1).pdf"
-            class="footer__social--link link__hover-effect link__hover-effect--white"
-            target="_blank"
-            >Resume</a
-          >
-        </div>
-        <div class="footer_copyright">Copyright © 2025 Travis Cloke</div>
+    </div>
+  </section>
+</main>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Does your business need a better website?</h2>
+      <p>Send me a short email about your business and what you'd like the site to do. I'll get back to you.</p>
+    </div>
+    <div class="contact-box">
+      <a class="btn btn-primary" href="mailto:travis.cloke84@hotmail.com?subject=Website%20for%20my%20business">Email Travis</a>
+      <span class="addr">travis.cloke84@hotmail.com</span>
+      <div class="others">
+        <a href="https://github.com/traviscloke126" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/travis-cloke-1ab463393/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
-    </footer>
-  </body>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Travis Cloke</span>
+    <span>Hutchinson, Kansas</span>
+  </div>
+</footer>
+</body>
 </html>
